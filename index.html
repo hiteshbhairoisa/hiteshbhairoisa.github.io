@@ -5,15 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}</style>
 <title>Roisa Hiteshbhai portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Roisa Hiteshbhai, a BCA student aiming for a stock market analyst internship. Has a candlestick header, skills, a project, a risk-reward position size calculator, education and contact details.">
+<meta name="claude:search" content="Personal portfolio website of Roisa Hiteshbhai, a BCA student aiming for a stock market analyst internship. Has a candlestick header, skills, a project, education and contact details.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
 /* layout: split hero with chart, then ruled sections, label column + content */
-:root{--bg:#f3f7f5;--panel:#fff;--fg:#10231f;--muted:#4f665f;--line:#cfdcd6;--accent:#0b6e5a;--on:#fff;--down:#c2453b;--up:#12805f;
+:root{color-scheme:light;--bg:#ffffff;--panel:#fff;--fg:#10231f;--muted:#4f665f;--line:#cfdcd6;--accent:#0b6e5a;--on:#fff;--down:#c2453b;--up:#12805f;
 --d:'Sora',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1714;--panel:#11231f;--fg:#e4f0eb;--muted:#93ada4;--line:#223b34;--accent:#43c7a5;--on:#06140f;--down:#f0796d;--up:#43c7a5;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0a1714;--panel:#11231f;--fg:#e4f0eb;--muted:#93ada4;--line:#223b34;--accent:#43c7a5;--on:#06140f;--down:#f0796d;--up:#43c7a5;color-scheme:dark}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--b)}
 *{box-sizing:border-box}
@@ -47,10 +45,6 @@ p{margin:0 0 12px}ul{padding-left:18px;margin:8px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .tags span{font:500 12px var(--m);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
-.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-label{font-size:13px;color:var(--muted);display:block}
-input{width:100%;margin-top:4px;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:500 15px var(--m)}
-output{display:block;margin-top:16px;font:500 15px/1.9 var(--m);white-space:pre-line}
 .edu{display:grid;grid-template-columns:110px 1fr;gap:6px 16px;margin-bottom:18px}
 .edu time{font:500 13px var(--m);color:var(--accent)}
 .edu div{min-width:0}
@@ -61,7 +55,7 @@ footer .w{padding-block:22px}
 </style>
 </head>
 <body>
-<nav><div class="w"><b>Roisa Hiteshbhai</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#risk">Risk tool</a><a href="#education">Education</a><a href="#contact">Contact</a><button id="theme" type="button">Theme</button></div></nav>
+<nav><div class="w"><b>Roisa Hiteshbhai</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
 <header class="w hero">
 <div><p class="role">Aspiring Financial / Stock Market Analyst &amp; Trader</p><h1>Learning the market with data and discipline.</h1>
 <p class="lead">Final-year BCA student from Gujarat, looking for an internship as a Stock Market Analyst or Trader Trainee.</p>
@@ -80,9 +74,6 @@ footer .w{padding-block:22px}
 <section id="project"><div class="w"><h2>Project</h2><div class="card"><h3>Zolo Fashion</h3><p>Online fashion shopping website, built as an academic project.</p>
 <ul><li>Customer side and admin page, working like a real e-commerce site</li><li>Product listing, add to cart, search and filter, login and signup</li><li>Run and tested on a local XAMPP server</li></ul>
 <div class="tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>XAMPP</span></div></div></div></section>
-<section id="risk"><div class="w"><div><h2>Risk tool</h2><p class="lead">Position size for a long (buy) trade, before entering it.</p></div><div class="card">
-<div class="form"><label>Capital (₹)<input id="cap" type="number" min="0" value="100000"></label><label>Risk per trade (%)<input id="rp" type="number" min="0" step="0.1" value="1"></label><label>Entry price (₹)<input id="en" type="number" min="0" value="500"></label><label>Stop-loss (₹)<input id="sl" type="number" min="0" value="480"></label><label>Target (₹)<input id="tg" type="number" min="0" value="560"></label></div>
-<output id="out" aria-live="polite"></output><p class="lead" style="font-size:13px;margin:10px 0 0">Example values. Brokerage, taxes and slippage are not included. For learning only, not investment advice.</p></div></div></section>
 <section id="education"><div class="w"><h2>Education</h2><div>
 <div class="edu"><time>2024–2027</time><div><h3>Bachelor of Computer Applications</h3>Vrundavan Education Campus, Ganeshpura, Mahesana<br>Hemchandracharya North Gujarat University<br>3rd year · Semester 4 SGPA 6.27 / 10</div></div>
 <div class="edu"><time>2024</time><div><h3>12th, GSHSEB · 77.02%</h3>Eklavya Model School, Jagana, Palanpur</div></div>
@@ -92,17 +83,10 @@ footer .w{padding-block:22px}
 <footer><div class="w">© 2026 Roisa Hiteshbhai</div></footer>
 <script>
 const $=id=>document.getElementById(id);
-$('theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
 let s='',p=180;
 [14,-8,10,18,-12,-9,16,11,-7,20,-10,13,9,-6,17].forEach((m,i)=>{const o=p,c=p-m,x=18+i*26,col=m>0?'var(--up)':'var(--down)';p=c;
 s+=`<line x1="${x}" x2="${x}" y1="${Math.min(o,c)-9}" y2="${Math.max(o,c)+9}" stroke="${col}" stroke-width="2"/><rect x="${x-8}" y="${Math.min(o,c)}" width="16" height="${Math.abs(m)}" fill="${col}"/>`});
 $('chart').innerHTML=[50,110,170,230].map(y=>`<line x1="0" x2="400" y1="${y}" y2="${y}" stroke="var(--line)"/>`).join('')+s;
-const inr=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2});
-function calc(){const [c,r,e,l,t]=['cap','rp','en','sl','tg'].map(i=>+$(i).value);
-if(!(c>0&&r>0&&e>0&&l>0&&l<e&&t>e)){$('out').textContent='Enter positive values, with stop-loss below entry and target above entry.';return}
-const q=Math.min(Math.floor(c*r/100/(e-l)),Math.floor(c/e));
-$('out').textContent=`Quantity: ${q} shares\nAmount invested: ${inr(q*e)}\nPossible loss: ${inr(q*(e-l))}\nPossible profit: ${inr(q*(t-e))}\nRisk : reward = 1 : ${((t-e)/(e-l)).toFixed(2)}`}
-['cap','rp','en','sl','tg'].forEach(i=>$(i).oninput=calc);calc();
 $('copy').onclick=()=>{const b=$('copy');const fail=()=>{getSelection().selectAllChildren($('mail'));b.textContent='Email selected'};
 navigator.clipboard?navigator.clipboard.writeText($('mail').textContent).then(()=>b.textContent='Copied',fail):fail()};
 </script>
